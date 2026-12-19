@@ -1,0 +1,1840 @@
+{
+  "settings": {
+    "targetAge": 4,
+    "crowdDensity": "wimmelbilder",
+    "aspectRatio": 1.7778,
+    "baseHeroWidthPct": 3.2,
+    "autoHintSeconds": 28
+  },
+  "hero": {
+    "id": "nalua",
+    "displayName": "la Princesa Nalúa",
+    "isPlaceholder": false,
+    "badgeSrc": "./assets/hero/nalua-jardin-badge.png",
+    "spriteSrc": "./assets/hero/nalua-jardin-sprite.png",
+    "outfitClue": "Busca a la Princesa Nalúa con su vestido rosa de flores de cerezo, sus trenzas moradas y su cetro brillante.",
+    "audioIntroSrc": null,
+    "audioFoundSrc": null,
+    "phrases": {
+      "intro": "¡Busca dónde se ha escondido la Princesa Nalúa en la fiesta!",
+      "hintZone": "¡Mira con atención dentro del círculo mágico de estrellitas!",
+      "hintWave": "¡Cucú, Nalúa! ¡Mira cómo saluda y brilla!",
+      "found": "¡Bravo, Nalúa! ¡Te has encontrado entre todos los invitados!"
+    }
+  },
+  "worlds": [
+    {
+      "id": "mega-reino",
+      "difficulty": "gigante",
+      "aspectRatio": 1.2262,
+      "baseHeroWidthPct": 1.42,
+      "icon": "🗺️",
+      "shortLabel": "Mega-Reino",
+      "title": "1. El Gran Mapa Gigante de los 6 Reinos",
+      "subtitle": "¡Súper lámina gigante para tablet! Busca a Nalúa, la pelota roja, a Vaiana, a Frozen y la corona real.",
+      "bgSrc": "./assets/worlds/mundo-7-megareino.jpg",
+      "hero": {
+        "badgeSrc": "./assets/hero/nalua-baile-badge.png",
+        "spriteSrc": "./assets/hero/nalua-baile-sprite.png",
+        "outfitClue": "En el Mapa Gigante del Reino, Nalúa lleva su vestido amarillo y azul de estrellitas, melena castaña, tiara con corazón rojo y varita."
+      },
+      "spots": [
+        {
+          "id": "laberinto-fuente-izq",
+          "mode": "crowd",
+          "x": 0.19,
+          "y": 0.17,
+          "scale": 0.96,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.028,
+          "hintText": "Mira arriba a la izquierda junto a la fuente redonda del laberinto de setos."
+        },
+        {
+          "id": "terrazas-te-arriba",
+          "mode": "crowd",
+          "x": 0.43,
+          "y": 0.09,
+          "scale": 0.92,
+          "cropBottom": 0.24,
+          "flipX": true,
+          "hitRadius": 0.027,
+          "hintText": "Mira arriba en las mesitas con sombrillas de rayas del jardín del té."
+        },
+        {
+          "id": "desfile-carroza-rosa",
+          "mode": "crowd",
+          "x": 0.69,
+          "y": 0.17,
+          "scale": 0.96,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.028,
+          "hintText": "Mira arriba a la derecha saludando al desfile de carrozas reales."
+        },
+        {
+          "id": "banquete-terraza-palacio",
+          "mode": "crowd",
+          "x": 0.83,
+          "y": 0.07,
+          "scale": 0.9,
+          "cropBottom": 0.26,
+          "flipX": true,
+          "hitRadius": 0.027,
+          "hintText": "Mira arriba del todo a la derecha junto a las mesas largas del jardín de palacio."
+        },
+        {
+          "id": "hornos-panaderia-real",
+          "mode": "crowd",
+          "x": 0.11,
+          "y": 0.44,
+          "scale": 0.95,
+          "cropBottom": 0.18,
+          "flipX": false,
+          "hitRadius": 0.028,
+          "hintText": "Mira a la izquierda cerca de los hornos de ladrillo de los pasteleros."
+        },
+        {
+          "id": "fuentes-chocolate",
+          "mode": "crowd",
+          "x": 0.24,
+          "y": 0.56,
+          "scale": 0.98,
+          "cropBottom": 0.2,
+          "flipX": true,
+          "hitRadius": 0.028,
+          "hintText": "¡Mmm! Mira en el centro-izquierda junto a las grandes fuentes de chocolate."
+        },
+        {
+          "id": "carpas-tartas-rayas",
+          "mode": "crowd",
+          "x": 0.36,
+          "y": 0.43,
+          "scale": 0.95,
+          "cropBottom": 0.22,
+          "flipX": true,
+          "hitRadius": 0.028,
+          "hintText": "Mira frente a las carpas de rayas llenas de tartas de varios pisos."
+        },
+        {
+          "id": "tiovivo-dorado-centro",
+          "mode": "crowd",
+          "x": 0.58,
+          "y": 0.51,
+          "scale": 0.98,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.028,
+          "hintText": "Mira en el centro-derecha delante del tiovivo dorado de caballitos."
+        },
+        {
+          "id": "quiosco-orquesta-baile",
+          "mode": "crowd",
+          "x": 0.88,
+          "y": 0.49,
+          "scale": 0.96,
+          "cropBottom": 0,
+          "flipX": true,
+          "hitRadius": 0.028,
+          "hintText": "Mira a la derecha en la pista circular donde bailan junto al quiosco de música."
+        },
+        {
+          "id": "puente-laguna-cisnes",
+          "mode": "crowd",
+          "x": 0.24,
+          "y": 0.83,
+          "scale": 0.96,
+          "cropBottom": 0.26,
+          "flipX": false,
+          "hitRadius": 0.028,
+          "hintText": "Mira abajo a la izquierda cruzando el puente de piedra sobre los barcos cisne."
+        },
+        {
+          "id": "terrazas-palmeras-sur",
+          "mode": "crowd",
+          "x": 0.36,
+          "y": 0.91,
+          "scale": 1,
+          "cropBottom": 0.22,
+          "flipX": true,
+          "hitRadius": 0.029,
+          "hintText": "Mira abajo entre las sombrillas de colores cerca de las palmeras."
+        },
+        {
+          "id": "pista-patinaje-cristal",
+          "mode": "crowd",
+          "x": 0.73,
+          "y": 0.82,
+          "scale": 0.98,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.028,
+          "hintText": "Mira abajo a la derecha patinando en medio del gran estanque de hielo."
+        }
+      ],
+      "bonusTargets": [
+        {
+          "itemId": "pelota-roja",
+          "spots": [
+            {
+              "id": "mega-pelota-te",
+              "mode": "crowd",
+              "x": 0.09,
+              "y": 0.27,
+              "scale": 1,
+              "hitRadius": 0.027,
+              "hintText": "La pelota roja está arriba a la izquierda cerca de las sombrillas del té."
+            },
+            {
+              "id": "mega-pelota-helados",
+              "mode": "crowd",
+              "x": 0.14,
+              "y": 0.59,
+              "scale": 1,
+              "hitRadius": 0.027,
+              "hintText": "Mira a la izquierda entre los carritos de helados de colores."
+            },
+            {
+              "id": "mega-pelota-globos",
+              "mode": "crowd",
+              "x": 0.83,
+              "y": 0.36,
+              "scale": 0.96,
+              "hitRadius": 0.027,
+              "hintText": "La pelota roja rodó cerca de los niños con globos encima del quiosco de baile."
+            },
+            {
+              "id": "mega-pelota-picnic",
+              "mode": "crowd",
+              "x": 0.45,
+              "y": 0.71,
+              "scale": 0.98,
+              "hitRadius": 0.027,
+              "hintText": "Mira en el césped verde donde hacen picnic junto a la laguna."
+            }
+          ]
+        },
+        {
+          "itemId": "vaiana",
+          "spots": [
+            {
+              "id": "mega-vaiana-muelle",
+              "mode": "crowd",
+              "x": 0.16,
+              "y": 0.89,
+              "scale": 1,
+              "cropBottom": 0,
+              "hitRadius": 0.029,
+              "hintText": "Vaiana saluda abajo a la izquierda en el muelle de los barcos cisne."
+            },
+            {
+              "id": "mega-vaiana-palmeras",
+              "mode": "crowd",
+              "x": 0.24,
+              "y": 0.74,
+              "scale": 0.96,
+              "cropBottom": 0,
+              "hitRadius": 0.028,
+              "hintText": "Busca a Vaiana junto a las palmeras y el agua turquesa de la laguna."
+            },
+            {
+              "id": "mega-vaiana-puente-norte",
+              "mode": "crowd",
+              "x": 0.19,
+              "y": 0.71,
+              "scale": 0.94,
+              "cropBottom": 0.24,
+              "hitRadius": 0.028,
+              "hintText": "Vaiana cruza el puente alto de piedra sobre la laguna azul."
+            },
+            {
+              "id": "mega-vaiana-sombrillas",
+              "mode": "crowd",
+              "x": 0.41,
+              "y": 0.55,
+              "scale": 0.96,
+              "cropBottom": 0.2,
+              "hitRadius": 0.028,
+              "hintText": "Vaiana descansa en las mesitas con sombrillas junto al mercado de dulces."
+            }
+          ]
+        },
+        {
+          "itemId": "frozen",
+          "spots": [
+            {
+              "id": "mega-frozen-hielo",
+              "mode": "crowd",
+              "x": 0.79,
+              "y": 0.79,
+              "scale": 0.98,
+              "cropBottom": 0,
+              "hitRadius": 0.029,
+              "hintText": "Frozen patina abajo a la derecha cerca de los unicornios de hielo."
+            },
+            {
+              "id": "mega-frozen-casetas",
+              "mode": "crowd",
+              "x": 0.65,
+              "y": 0.69,
+              "scale": 0.95,
+              "cropBottom": 0.2,
+              "hitRadius": 0.028,
+              "hintText": "Busca a Frozen frente a las casetas de madera encima del estanque helado."
+            },
+            {
+              "id": "mega-frozen-fuente",
+              "mode": "crowd",
+              "x": 0.31,
+              "y": 0.09,
+              "scale": 0.94,
+              "cropBottom": 0,
+              "hitRadius": 0.028,
+              "hintText": "Frozen pasea arriba junto a la fuente azul más alta del jardín."
+            },
+            {
+              "id": "mega-frozen-barandilla",
+              "mode": "crowd",
+              "x": 0.69,
+              "y": 0.92,
+              "scale": 1,
+              "cropBottom": 0.2,
+              "hitRadius": 0.029,
+              "hintText": "Mira abajo del todo a la derecha junto a la barandilla del estanque de cristal."
+            }
+          ]
+        },
+        {
+          "itemId": "corona-real",
+          "spots": [
+            {
+              "id": "mega-corona-carrozas",
+              "mode": "crowd",
+              "x": 0.78,
+              "y": 0.13,
+              "scale": 1,
+              "hitRadius": 0.027,
+              "hintText": "La corona dorada se cayó en la escalinata junto al desfile de carrozas."
+            },
+            {
+              "id": "mega-corona-tartas",
+              "mode": "crowd",
+              "x": 0.33,
+              "y": 0.39,
+              "scale": 1,
+              "hitRadius": 0.027,
+              "hintText": "La corona real brilla sobre las mesas llenas de tartas."
+            },
+            {
+              "id": "mega-corona-titeres",
+              "mode": "crowd",
+              "x": 0.75,
+              "y": 0.48,
+              "scale": 1,
+              "hitRadius": 0.027,
+              "hintText": "Mira en el teatrillo rojo de marionetas en el centro-derecha."
+            },
+            {
+              "id": "mega-corona-castillito",
+              "mode": "crowd",
+              "x": 0.83,
+              "y": 0.86,
+              "scale": 1,
+              "hitRadius": 0.027,
+              "hintText": "La corona brilla junto al pequeño castillo de cristal dentro de la pista de hielo."
+            }
+          ]
+        }
+      ],
+      "decoys": [
+        {
+          "id": "mega-fuentes-laberinto",
+          "label": "Laberinto de Fuentes",
+          "visual": "hotspot",
+          "x": 0.29,
+          "y": 0.24,
+          "hitRadius": 0.045,
+          "message": "¡Qué fresquita suena el agua en las tres fuentes del laberinto real!"
+        },
+        {
+          "id": "mega-carroza-oro",
+          "label": "Carroza Dorada",
+          "visual": "hotspot",
+          "x": 0.65,
+          "y": 0.1,
+          "hitRadius": 0.048,
+          "message": "¡Tataratán! Las trompetas anuncian el paso de la gran carroza dorada."
+        },
+        {
+          "id": "mega-carroza-azul",
+          "label": "Carrozas de Caballos",
+          "visual": "hotspot",
+          "x": 0.81,
+          "y": 0.2,
+          "hitRadius": 0.048,
+          "message": "¡Trota, caballito blanco! Cuántas princesas saludan al desfile."
+        },
+        {
+          "id": "mega-hornos-pan",
+          "label": "Panadería de Palacio",
+          "visual": "hotspot",
+          "x": 0.08,
+          "y": 0.38,
+          "hitRadius": 0.048,
+          "message": "¡Huele a bollitos recién horneados y bizcocho calentito!"
+        },
+        {
+          "id": "mega-fuente-choco",
+          "label": "Fuentes de Chocolate",
+          "visual": "hotspot",
+          "x": 0.21,
+          "y": 0.47,
+          "hitRadius": 0.045,
+          "message": "¡Ñam, ñam! Fresas bañadas en dos fuentes gigantes de chocolate."
+        },
+        {
+          "id": "mega-tiovivo-feria",
+          "label": "Tiovivo Real",
+          "visual": "hotspot",
+          "x": 0.61,
+          "y": 0.47,
+          "hitRadius": 0.048,
+          "message": "¡Gira el tiovivo de caballitos al ritmo de la feria!"
+        },
+        {
+          "id": "mega-barcas-cisne",
+          "label": "Laguna de Cisnes",
+          "visual": "hotspot",
+          "x": 0.28,
+          "y": 0.8,
+          "hitRadius": 0.048,
+          "message": "¡Splash! Las barcas con forma de cisne navegan bajo los puentes."
+        },
+        {
+          "id": "mega-unicornios-hielo",
+          "label": "Estanque de Cristal",
+          "visual": "hotspot",
+          "x": 0.66,
+          "y": 0.82,
+          "hitRadius": 0.048,
+          "message": "¡Mira qué esculturas de unicornios de hielo en mitad del estanque!"
+        }
+      ]
+    },
+    {
+      "id": "fiesta-jardin",
+      "difficulty": "normal",
+      "baseHeroWidthPct": 3.2,
+      "icon": "🌸",
+      "shortLabel": "Merienda",
+      "title": "2. La Merienda Real en el Jardín",
+      "subtitle": "¿Dónde está Nalúa Princesa de las Flores entre los cafés y las tartas?",
+      "bgSrc": "./assets/worlds/mundo-1-jardin.jpg",
+      "hero": {
+        "badgeSrc": "./assets/hero/nalua-jardin-badge.png",
+        "spriteSrc": "./assets/hero/nalua-jardin-sprite.png",
+        "outfitClue": "En el Jardín Real, Nalúa lleva su vestido rosa de flores de cerezo, trenzas moradas, tiara dorada y cetro mágico."
+      },
+      "spots": [
+        {
+          "id": "mesas-cafe-sombrillas",
+          "mode": "crowd",
+          "x": 0.17,
+          "y": 0.45,
+          "scale": 0.94,
+          "cropBottom": 0.24,
+          "flipX": false,
+          "hitRadius": 0.05,
+          "hintText": "Mira a la izquierda entre las mesitas con sombrillas donde toman café."
+        },
+        {
+          "id": "buffet-tartas",
+          "mode": "crowd",
+          "x": 0.54,
+          "y": 0.27,
+          "scale": 0.84,
+          "cropBottom": 0.28,
+          "flipX": true,
+          "hitRadius": 0.048,
+          "hintText": "¡Mmm! Mira arriba cerca de la gran mesa llena de tartas de varios pisos."
+        },
+        {
+          "id": "glorieta-baile",
+          "mode": "crowd",
+          "x": 0.72,
+          "y": 0.41,
+          "scale": 0.92,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.05,
+          "hintText": "Mira a la derecha donde bailan las parejas alrededor del quiosco de música."
+        },
+        {
+          "id": "balcon-castillo",
+          "mode": "crowd",
+          "x": 0.29,
+          "y": 0.13,
+          "scale": 0.76,
+          "cropBottom": 0.3,
+          "flipX": false,
+          "hitRadius": 0.048,
+          "hintText": "Mira arriba en la terraza de piedra del castillo."
+        },
+        {
+          "id": "merienda-abajo-izq",
+          "mode": "crowd",
+          "x": 0.14,
+          "y": 0.84,
+          "scale": 1.06,
+          "cropBottom": 0.22,
+          "flipX": false,
+          "hitRadius": 0.052,
+          "hintText": "Mira abajo a la izquierda en las mesitas del té y los pastelitos."
+        },
+        {
+          "id": "fiesta-cesped",
+          "mode": "crowd",
+          "x": 0.81,
+          "y": 0.73,
+          "scale": 0.98,
+          "cropBottom": 0,
+          "flipX": true,
+          "hitRadius": 0.05,
+          "hintText": "Mira abajo a la derecha entre los invitados que miran jugar a los perritos."
+        }
+      ],
+      "decoys": [
+        {
+          "id": "cafeteria-sombrillas",
+          "label": "Mesas de Café",
+          "visual": "hotspot",
+          "x": 0.24,
+          "y": 0.36,
+          "hitRadius": 0.065,
+          "message": "¡Qué rico huele el café recién servido bajo las sombrillas!"
+        },
+        {
+          "id": "mesa-postres-chefs",
+          "label": "Buffet de Tartas",
+          "visual": "hotspot",
+          "x": 0.62,
+          "y": 0.22,
+          "hitRadius": 0.065,
+          "message": "¡Cuántas tartas de chocolate y fresa han traído los pasteleros!"
+        },
+        {
+          "id": "orquesta-glorieta",
+          "label": "Quiosco de Música",
+          "visual": "hotspot",
+          "x": 0.8,
+          "y": 0.35,
+          "hitRadius": 0.065,
+          "message": "¡Violines y música alegre para que bailen los príncipes!"
+        },
+        {
+          "id": "fuente-barquitos",
+          "label": "Fuente de los Barquitos",
+          "visual": "hotspot",
+          "x": 0.49,
+          "y": 0.69,
+          "hitRadius": 0.07,
+          "message": "¡Mira cómo navegan los barquitos de vela en la fuente!"
+        },
+        {
+          "id": "puente-patitos",
+          "label": "Río de los Patitos",
+          "visual": "hotspot",
+          "x": 0.35,
+          "y": 0.86,
+          "hitRadius": 0.065,
+          "message": "¡Cuac, cuac! Los patitos nadan bajo el puente de piedra."
+        },
+        {
+          "id": "perritos-cesped",
+          "label": "Perritos Jugando",
+          "visual": "hotspot",
+          "x": 0.85,
+          "y": 0.84,
+          "hitRadius": 0.065,
+          "message": "¡Guau, guau! Los perritos reales corren por el césped."
+        }
+      ],
+      "bonusTargets": [
+        {
+          "itemId": "pelota-roja",
+          "spots": [
+            {
+              "id": "pelota-cesped-centro",
+              "mode": "crowd",
+              "x": 0.61,
+              "y": 0.78,
+              "scale": 0.95,
+              "hitRadius": 0.048,
+              "hintText": "La pelota roja está abajo en el césped cerca de la fuente."
+            },
+            {
+              "id": "pelota-sombrillas-izq",
+              "mode": "crowd",
+              "x": 0.09,
+              "y": 0.56,
+              "scale": 0.92,
+              "hitRadius": 0.048,
+              "hintText": "Mira a la izquierda en el camino junto a las sombrillas."
+            },
+            {
+              "id": "pelota-terraza-der",
+              "mode": "crowd",
+              "x": 0.88,
+              "y": 0.52,
+              "scale": 0.9,
+              "hitRadius": 0.048,
+              "hintText": "La pelota roja rodó a la derecha cerca de los bailarines."
+            }
+          ]
+        },
+        {
+          "itemId": "vaiana",
+          "spots": [
+            {
+              "id": "vaiana-puente-rio",
+              "mode": "crowd",
+              "x": 0.41,
+              "y": 0.83,
+              "scale": 0.98,
+              "cropBottom": 0.2,
+              "hitRadius": 0.05,
+              "hintText": "Vaiana mira a los patitos junto al puente de piedra de abajo."
+            },
+            {
+              "id": "vaiana-fuente-barcos",
+              "mode": "crowd",
+              "x": 0.57,
+              "y": 0.64,
+              "scale": 0.94,
+              "cropBottom": 0,
+              "hitRadius": 0.05,
+              "hintText": "Busca a Vaiana junto al agua de la fuente central."
+            },
+            {
+              "id": "vaiana-tartas-arriba",
+              "mode": "crowd",
+              "x": 0.44,
+              "y": 0.28,
+              "scale": 0.86,
+              "cropBottom": 0.22,
+              "hitRadius": 0.048,
+              "hintText": "Vaiana ha subido a probar las tartas del buffet real."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gran-baile",
+      "difficulty": "normal",
+      "baseHeroWidthPct": 3.2,
+      "icon": "💃",
+      "shortLabel": "Baile",
+      "title": "3. El Gran Baile y Café de Palacio",
+      "subtitle": "¿Dónde está Nalúa con su vestido de estrellas doradas y azules?",
+      "bgSrc": "./assets/worlds/mundo-2-baile.jpg",
+      "hero": {
+        "badgeSrc": "./assets/hero/nalua-baile-badge.png",
+        "spriteSrc": "./assets/hero/nalua-baile-sprite.png",
+        "outfitClue": "En el Gran Baile de Palacio, Nalúa tiene su melena castaña suelta, vestido amarillo y azul de estrellitas, tiara con corazón rojo y varita de estrella."
+      },
+      "spots": [
+        {
+          "id": "rincon-cafes",
+          "mode": "crowd",
+          "x": 0.16,
+          "y": 0.78,
+          "scale": 1.04,
+          "cropBottom": 0.24,
+          "flipX": false,
+          "hitRadius": 0.052,
+          "hintText": "Mira abajo a la izquierda entre las mesitas donde toman café y dulces."
+        },
+        {
+          "id": "balcon-dorado-izq",
+          "mode": "crowd",
+          "x": 0.13,
+          "y": 0.29,
+          "scale": 0.82,
+          "cropBottom": 0.32,
+          "flipX": false,
+          "hitRadius": 0.048,
+          "hintText": "Mira arriba a la izquierda asomada en el balcón dorado."
+        },
+        {
+          "id": "pista-vals",
+          "mode": "crowd",
+          "x": 0.48,
+          "y": 0.59,
+          "scale": 0.96,
+          "cropBottom": 0,
+          "flipX": true,
+          "hitRadius": 0.05,
+          "hintText": "Mira en el centro del salón entre las parejas que bailan el vals."
+        },
+        {
+          "id": "escalinata-real",
+          "mode": "crowd",
+          "x": 0.77,
+          "y": 0.43,
+          "scale": 0.86,
+          "cropBottom": 0,
+          "flipX": true,
+          "hitRadius": 0.048,
+          "hintText": "Mira en la gran escalera roja de la derecha."
+        },
+        {
+          "id": "banquete-tartas",
+          "mode": "crowd",
+          "x": 0.79,
+          "y": 0.68,
+          "scale": 1,
+          "cropBottom": 0.26,
+          "flipX": true,
+          "hitRadius": 0.05,
+          "hintText": "Mira a la derecha junto a la mesa larga de las tartas gigantes."
+        },
+        {
+          "id": "junto-orquesta",
+          "mode": "crowd",
+          "x": 0.36,
+          "y": 0.43,
+          "scale": 0.86,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.048,
+          "hintText": "Mira cerca de la orquesta de violines, arpa y piano."
+        }
+      ],
+      "decoys": [
+        {
+          "id": "barra-cafe",
+          "label": "Cafetería Real",
+          "visual": "hotspot",
+          "x": 0.06,
+          "y": 0.63,
+          "hitRadius": 0.065,
+          "message": "¡Marchando chocolate caliente y café espumoso para el salón!"
+        },
+        {
+          "id": "orquesta-arpa",
+          "label": "Orquesta del Palacio",
+          "visual": "hotspot",
+          "x": 0.3,
+          "y": 0.42,
+          "hitRadius": 0.065,
+          "message": "¡Qué bonito suenan el arpa dorada y el piano de cola!"
+        },
+        {
+          "id": "malabaristas",
+          "label": "Malabaristas",
+          "visual": "hotspot",
+          "x": 0.66,
+          "y": 0.45,
+          "hitRadius": 0.065,
+          "message": "¡Hopla! Los malabaristas lanzan bolitas de colores al aire."
+        },
+        {
+          "id": "parejas-centro",
+          "label": "Pista de Baile",
+          "visual": "hotspot",
+          "x": 0.43,
+          "y": 0.7,
+          "hitRadius": 0.065,
+          "message": "¡Un, dos, tres! Qué vestidos tan bonitos giran en la pista."
+        },
+        {
+          "id": "gatitos-lazos",
+          "label": "Gatitos Traviesos",
+          "visual": "hotspot",
+          "x": 0.64,
+          "y": 0.91,
+          "hitRadius": 0.065,
+          "message": "¡Miau! Los gatitos juegan con cintas debajo de la mesa de dulces."
+        },
+        {
+          "id": "mesa-frutas-ponche",
+          "label": "Mesa de Postres",
+          "visual": "hotspot",
+          "x": 0.92,
+          "y": 0.82,
+          "hitRadius": 0.065,
+          "message": "¡Fresas, pasteles y ponche dulce para todos los invitados!"
+        }
+      ],
+      "bonusTargets": [
+        {
+          "itemId": "frozen",
+          "spots": [
+            {
+              "id": "frozen-balcon-der",
+              "mode": "crowd",
+              "x": 0.86,
+              "y": 0.28,
+              "scale": 0.84,
+              "cropBottom": 0.28,
+              "hitRadius": 0.048,
+              "hintText": "Frozen saluda desde el balcón alto de la derecha."
+            },
+            {
+              "id": "frozen-vals-izq",
+              "mode": "crowd",
+              "x": 0.31,
+              "y": 0.66,
+              "scale": 0.96,
+              "cropBottom": 0,
+              "hitRadius": 0.05,
+              "hintText": "Busca a Frozen en la pista de baile a la izquierda del centro."
+            },
+            {
+              "id": "frozen-escalera-centro",
+              "mode": "crowd",
+              "x": 0.56,
+              "y": 0.36,
+              "scale": 0.86,
+              "cropBottom": 0.18,
+              "hitRadius": 0.048,
+              "hintText": "Frozen baja por la gran escalinata del salón."
+            }
+          ]
+        },
+        {
+          "itemId": "corona-real",
+          "spots": [
+            {
+              "id": "corona-piano",
+              "mode": "crowd",
+              "x": 0.24,
+              "y": 0.45,
+              "scale": 0.95,
+              "hitRadius": 0.048,
+              "hintText": "La corona dorada brilla cerca de la orquesta y el arpa."
+            },
+            {
+              "id": "corona-mesa-dulces",
+              "mode": "crowd",
+              "x": 0.84,
+              "y": 0.78,
+              "scale": 1,
+              "hitRadius": 0.048,
+              "hintText": "Mira abajo a la derecha entre las bandejas de postres."
+            },
+            {
+              "id": "corona-alfombra-roja",
+              "mode": "crowd",
+              "x": 0.72,
+              "y": 0.53,
+              "scale": 0.94,
+              "hitRadius": 0.048,
+              "hintText": "La corona se quedó en un escalón de la alfombra roja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festival-reino",
+      "difficulty": "normal",
+      "baseHeroWidthPct": 3.2,
+      "icon": "🎠",
+      "shortLabel": "Festival",
+      "title": "4. El Gran Festival del Reino",
+      "subtitle": "¿Dónde está Nalúa entre las barcas de cisne, terrazas y puestos de dulces?",
+      "bgSrc": "./assets/worlds/mundo-3-nubes.jpg",
+      "hero": {
+        "badgeSrc": "./assets/hero/nalua-festival-badge.png",
+        "spriteSrc": "./assets/hero/nalua-festival-sprite.png",
+        "outfitClue": "En el Festival del Reino, Nalúa lleva su vestido rojo coral de flores, dos trenzas castañas, tiara dorada y cetro brillante."
+      },
+      "spots": [
+        {
+          "id": "terraza-cafe-castillo",
+          "mode": "crowd",
+          "x": 0.35,
+          "y": 0.39,
+          "scale": 0.84,
+          "cropBottom": 0.22,
+          "flipX": false,
+          "hitRadius": 0.048,
+          "hintText": "Mira en la terraza redonda del castillo donde toman café."
+        },
+        {
+          "id": "junto-tiovivo",
+          "mode": "crowd",
+          "x": 0.19,
+          "y": 0.72,
+          "scale": 0.98,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.05,
+          "hintText": "Mira abajo a la izquierda cerquita del tiovivo de caballitos."
+        },
+        {
+          "id": "puente-nubes-arriba",
+          "mode": "crowd",
+          "x": 0.56,
+          "y": 0.13,
+          "scale": 0.76,
+          "cropBottom": 0.26,
+          "flipX": true,
+          "hitRadius": 0.048,
+          "hintText": "Mira arriba del todo en el mirador de nubes con estrellas."
+        },
+        {
+          "id": "carpa-baile-nubes",
+          "mode": "crowd",
+          "x": 0.73,
+          "y": 0.31,
+          "scale": 0.84,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.048,
+          "hintText": "Mira arriba a la derecha en la carpa rosa donde bailan sobre las nubes."
+        },
+        {
+          "id": "puestos-dulces",
+          "mode": "crowd",
+          "x": 0.81,
+          "y": 0.79,
+          "scale": 1.02,
+          "cropBottom": 0.2,
+          "flipX": true,
+          "hitRadius": 0.052,
+          "hintText": "Mira abajo a la derecha frente a los puestos de gofres y pastelitos."
+        },
+        {
+          "id": "puente-piedra-cisnes",
+          "mode": "crowd",
+          "x": 0.49,
+          "y": 0.65,
+          "scale": 0.92,
+          "cropBottom": 0.24,
+          "flipX": true,
+          "hitRadius": 0.05,
+          "hintText": "Mira en el puente de piedra del centro sobre el río de los cisnes."
+        }
+      ],
+      "decoys": [
+        {
+          "id": "tiovivo",
+          "label": "Tiovivo Real",
+          "visual": "hotspot",
+          "x": 0.14,
+          "y": 0.64,
+          "hitRadius": 0.07,
+          "message": "¡Gira y gira el tiovivo dorado de caballitos!"
+        },
+        {
+          "id": "barca-cisne-abajo",
+          "label": "Barca Cisne",
+          "visual": "hotspot",
+          "x": 0.29,
+          "y": 0.89,
+          "hitRadius": 0.065,
+          "message": "¡Qué paseo tan divertido en la barca con forma de cisne!"
+        },
+        {
+          "id": "puente-arcoiris",
+          "label": "Puente Arcoíris",
+          "visual": "hotspot",
+          "x": 0.62,
+          "y": 0.41,
+          "hitRadius": 0.065,
+          "message": "¡Un puente de arcoíris que cruza hasta las nubes!"
+        },
+        {
+          "id": "barca-cisne-rio",
+          "label": "Río Encantado",
+          "visual": "hotspot",
+          "x": 0.63,
+          "y": 0.56,
+          "hitRadius": 0.065,
+          "message": "¡Hola desde el río azul! Sigue buscando entre tanta gente."
+        },
+        {
+          "id": "puesto-pastelitos",
+          "label": "Puestos de Postres",
+          "visual": "hotspot",
+          "x": 0.93,
+          "y": 0.84,
+          "hitRadius": 0.065,
+          "message": "¡Gofres calientes, helados y tartas para toda la feria!"
+        },
+        {
+          "id": "dragoncitos-jardin",
+          "label": "Dragoncitos y Hadas",
+          "visual": "hotspot",
+          "x": 0.53,
+          "y": 0.88,
+          "hitRadius": 0.065,
+          "message": "¡Hasta los dragoncitos bebés han venido hoy a la fiesta!"
+        }
+      ],
+      "bonusTargets": [
+        {
+          "itemId": "pelota-roja",
+          "spots": [
+            {
+              "id": "pelota-tiovivo",
+              "mode": "crowd",
+              "x": 0.09,
+              "y": 0.78,
+              "scale": 0.96,
+              "hitRadius": 0.048,
+              "hintText": "La pelota roja está abajo a la izquierda junto al tiovivo."
+            },
+            {
+              "id": "pelota-jardin-dragones",
+              "mode": "crowd",
+              "x": 0.64,
+              "y": 0.86,
+              "scale": 0.98,
+              "hitRadius": 0.048,
+              "hintText": "Los dragoncitos juegan con la pelota roja abajo en el césped."
+            },
+            {
+              "id": "pelota-nubes-der",
+              "mode": "crowd",
+              "x": 0.84,
+              "y": 0.36,
+              "scale": 0.88,
+              "hitRadius": 0.048,
+              "hintText": "La pelota roja subió hasta las nubes rosas de la derecha."
+            }
+          ]
+        },
+        {
+          "itemId": "vaiana",
+          "spots": [
+            {
+              "id": "vaiana-orilla-cisnes",
+              "mode": "crowd",
+              "x": 0.38,
+              "y": 0.76,
+              "scale": 0.96,
+              "cropBottom": 0.16,
+              "hitRadius": 0.05,
+              "hintText": "Vaiana saluda a las barcas cisne desde la orilla del río."
+            },
+            {
+              "id": "vaiana-puente-arcoiris",
+              "mode": "crowd",
+              "x": 0.58,
+              "y": 0.44,
+              "scale": 0.86,
+              "cropBottom": 0.22,
+              "hitRadius": 0.048,
+              "hintText": "Busca a Vaiana cerca del puente arcoíris en el centro."
+            },
+            {
+              "id": "vaiana-gofres-der",
+              "mode": "crowd",
+              "x": 0.72,
+              "y": 0.73,
+              "scale": 0.98,
+              "cropBottom": 0.18,
+              "hitRadius": 0.05,
+              "hintText": "Vaiana pasea cerca de las casetas de dulces de abajo a la derecha."
+            }
+          ]
+        },
+        {
+          "itemId": "corona-real",
+          "spots": [
+            {
+              "id": "corona-torre-cafe",
+              "mode": "crowd",
+              "x": 0.27,
+              "y": 0.36,
+              "scale": 0.9,
+              "hitRadius": 0.048,
+              "hintText": "La corona real está en la terraza redonda del castillo."
+            },
+            {
+              "id": "corona-mirador-nubes",
+              "mode": "crowd",
+              "x": 0.48,
+              "y": 0.16,
+              "scale": 0.86,
+              "hitRadius": 0.048,
+              "hintText": "Mira muy arriba en las nubes con estrellitas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palacio-hielo",
+      "difficulty": "experto",
+      "baseHeroWidthPct": 2.38,
+      "icon": "❄️",
+      "shortLabel": "Hielo",
+      "title": "5. El Palacio de Hielo (Nivel Experto)",
+      "subtitle": "¡Reto difícil! Muchos visten de azul: usa la lupa para encontrar a Nalúa Reina del Hielo.",
+      "bgSrc": "./assets/worlds/mundo-4-hielo.jpg",
+      "hero": {
+        "badgeSrc": "./assets/hero/nalua-hielo-badge.png",
+        "spriteSrc": "./assets/hero/nalua-hielo-sprite.png",
+        "outfitClue": "Nivel Experto: Nalúa tiene su melena castaña ondulada, vestido azul cristal de nieve, corona con corazón azul y varita de estrella helada."
+      },
+      "spots": [
+        {
+          "id": "puente-hielo-izq",
+          "mode": "crowd",
+          "x": 0.21,
+          "y": 0.21,
+          "scale": 0.78,
+          "cropBottom": 0.34,
+          "flipX": false,
+          "hitRadius": 0.041,
+          "hintText": "Mira arriba a la izquierda asomada en el puente alto de hielo."
+        },
+        {
+          "id": "escalinata-curva-der",
+          "mode": "crowd",
+          "x": 0.79,
+          "y": 0.33,
+          "scale": 0.84,
+          "cropBottom": 0.26,
+          "flipX": true,
+          "hitRadius": 0.042,
+          "hintText": "Mira en las escaleras curvas de cristal a la derecha de la cúpula."
+        },
+        {
+          "id": "casetas-chocolate",
+          "mode": "crowd",
+          "x": 0.69,
+          "y": 0.52,
+          "scale": 0.94,
+          "cropBottom": 0.32,
+          "flipX": true,
+          "hitRadius": 0.043,
+          "hintText": "Mira frente a las casetas de madera con tejado nevado."
+        },
+        {
+          "id": "patinadores-centro",
+          "mode": "crowd",
+          "x": 0.45,
+          "y": 0.65,
+          "scale": 0.96,
+          "cropBottom": 0,
+          "flipX": false,
+          "hitRadius": 0.043,
+          "hintText": "Mira en mitad de la pista de hielo entre las parejas que patinan."
+        },
+        {
+          "id": "cafe-sombrillas-izq",
+          "mode": "crowd",
+          "x": 0.09,
+          "y": 0.81,
+          "scale": 1.04,
+          "cropBottom": 0.3,
+          "flipX": false,
+          "hitRadius": 0.044,
+          "hintText": "Mira abajo del todo a la izquierda en las mesas de chocolate caliente."
+        },
+        {
+          "id": "balcon-superior-centro",
+          "mode": "crowd",
+          "x": 0.42,
+          "y": 0.17,
+          "scale": 0.76,
+          "cropBottom": 0.36,
+          "flipX": false,
+          "hitRadius": 0.041,
+          "hintText": "Mira muy arriba en la terraza larga del palacio nevado."
+        },
+        {
+          "id": "cafe-sombrillas-der",
+          "mode": "crowd",
+          "x": 0.91,
+          "y": 0.48,
+          "scale": 0.92,
+          "cropBottom": 0.28,
+          "flipX": true,
+          "hitRadius": 0.042,
+          "hintText": "Mira a la derecha en las mesitas con sombrillas junto a la nieve."
+        }
+      ],
+      "decoys": [
+        {
+          "id": "unicornio-hielo",
+          "label": "Escultura Unicornio",
+          "visual": "hotspot",
+          "x": 0.21,
+          "y": 0.68,
+          "hitRadius": 0.06,
+          "message": "¡Un unicornio mágico esculpido en hielo brillante!"
+        },
+        {
+          "id": "quiosco-orquesta-invierno",
+          "label": "Cúpula de Música",
+          "visual": "hotspot",
+          "x": 0.63,
+          "y": 0.33,
+          "hitRadius": 0.065,
+          "message": "¡La orquesta invernal toca música alegre bajo la nieve!"
+        },
+        {
+          "id": "pinguinos-pista",
+          "label": "Pingüinos Patinadores",
+          "visual": "hotspot",
+          "x": 0.38,
+          "y": 0.84,
+          "hitRadius": 0.06,
+          "message": "¡Mira qué bien patinan los pingüinos sobre el hielo!"
+        },
+        {
+          "id": "trineo-caballos",
+          "label": "Trineo Real",
+          "visual": "hotspot",
+          "x": 0.81,
+          "y": 0.88,
+          "hitRadius": 0.065,
+          "message": "¡Tilín, tilín! El trineo de caballos pasea junto a la pista."
+        },
+        {
+          "id": "castillo-escultura",
+          "label": "Castillo de Hielo",
+          "visual": "hotspot",
+          "x": 0.74,
+          "y": 0.69,
+          "hitRadius": 0.06,
+          "message": "¡Están tallando un pequeño castillo de cristal en la pista!"
+        },
+        {
+          "id": "casetas-dulces-nieve",
+          "label": "Casetas de Chocolate",
+          "visual": "hotspot",
+          "x": 0.61,
+          "y": 0.48,
+          "hitRadius": 0.06,
+          "message": "¡Chocolate calentito, churros y bollitos nevados!"
+        }
+      ],
+      "bonusTargets": [
+        {
+          "itemId": "frozen",
+          "spots": [
+            {
+              "id": "frozen-cupula-musica",
+              "mode": "crowd",
+              "x": 0.57,
+              "y": 0.35,
+              "scale": 0.86,
+              "cropBottom": 0.22,
+              "hitRadius": 0.042,
+              "hintText": "Frozen escucha los violines junto a la cúpula de cristal."
+            },
+            {
+              "id": "frozen-unicornio-hielo",
+              "mode": "crowd",
+              "x": 0.28,
+              "y": 0.66,
+              "scale": 0.96,
+              "cropBottom": 0,
+              "hitRadius": 0.043,
+              "hintText": "Frozen patina a la izquierda cerca del unicornio de hielo."
+            },
+            {
+              "id": "frozen-puente-central",
+              "mode": "crowd",
+              "x": 0.51,
+              "y": 0.21,
+              "scale": 0.78,
+              "cropBottom": 0.32,
+              "hitRadius": 0.041,
+              "hintText": "Mira arriba en los balcones nevados del palacio."
+            }
+          ]
+        },
+        {
+          "itemId": "pelota-roja",
+          "spots": [
+            {
+              "id": "pelota-pinguinos",
+              "mode": "crowd",
+              "x": 0.44,
+              "y": 0.86,
+              "scale": 0.96,
+              "hitRadius": 0.041,
+              "hintText": "¡Los pingüinos patinan detrás de la pelota roja abajo!"
+            },
+            {
+              "id": "pelota-nieve-der",
+              "mode": "crowd",
+              "x": 0.86,
+              "y": 0.63,
+              "scale": 0.92,
+              "hitRadius": 0.041,
+              "hintText": "La pelota roja destaca sobre la nieve a la derecha de la pista."
+            },
+            {
+              "id": "pelota-mesas-izq",
+              "mode": "crowd",
+              "x": 0.16,
+              "y": 0.54,
+              "scale": 0.9,
+              "hitRadius": 0.041,
+              "hintText": "Mira a la izquierda al borde de la pista helada."
+            }
+          ]
+        },
+        {
+          "itemId": "corona-real",
+          "spots": [
+            {
+              "id": "corona-trineo",
+              "mode": "crowd",
+              "x": 0.74,
+              "y": 0.86,
+              "scale": 0.98,
+              "hitRadius": 0.042,
+              "hintText": "La corona dorada está abajo a la derecha cerca del trineo."
+            },
+            {
+              "id": "corona-castillo-cristal",
+              "mode": "crowd",
+              "x": 0.68,
+              "y": 0.71,
+              "scale": 0.92,
+              "hitRadius": 0.041,
+              "hintText": "Mira junto a la escultura del castillo de hielo en la pista."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puerto-islas",
+      "difficulty": "experto",
+      "baseHeroWidthPct": 2.38,
+      "icon": "⛵",
+      "shortLabel": "Islas",
+      "title": "6. El Puerto de las Islas (Nivel Experto)",
+      "subtitle": "¡Galeones, canoas, terrazas y fiesta en la playa! ¿Dónde se esconde Nalúa?",
+      "bgSrc": "./assets/worlds/mundo-5-puerto.jpg",
+      "hero": {
+        "badgeSrc": "./assets/hero/nalua-puerto-badge.png",
+        "spriteSrc": "./assets/hero/nalua-puerto-sprite.png",
+        "outfitClue": "Nivel Experto: En el Puerto de las Islas, Nalúa lleva vestido rojo coral y verde agua del mar, corona con corazón rojo y varita de estrella dorada."
+      },
+      "spots": [
+        {
+          "id": "cubierta-galeon-central",
+          "mode": "crowd",
+          "x": 0.64,
+          "y": 0.48,
+          "scale": 0.86,
+          "cropBottom": 0.34,
+          "flipX": true,
+          "hitRadius": 0.042,
+          "hintText": "¡Al abordaje! Mira en la cubierta de madera del gran barco central."
+        },
+        {
+          "id": "terraza-sombrillas-arriba",
+          "mode": "crowd",
+          "x": 0.31,
+          "y": 0.13,
+          "scale": 0.78,
+          "cropBottom": 0.32,
+          "flipX": false,
+          "hitRadius": 0.041,
+          "hintText": "Mira arriba en la terraza alta de piedra con sombrillas."
+        },
+        {
+          "id": "puestos-toldos-muelle",
+          "mode": "crowd",
+          "x": 0.39,
+          "y": 0.28,
+          "scale": 0.86,
+          "cropBottom": 0.24,
+          "flipX": false,
+          "hitRadius": 0.042,
+          "hintText": "Mira frente a los puestos con toldos de rayas en el muelle."
+        },
+        {
+          "id": "buffet-pinas-tartas",
+          "mode": "crowd",
+          "x": 0.11,
+          "y": 0.49,
+          "scale": 0.94,
+          "cropBottom": 0.28,
+          "flipX": false,
+          "hitRadius": 0.043,
+          "hintText": "Mira a la izquierda junto a la mesa de piñas y tartas tropicales."
+        },
+        {
+          "id": "banquete-playa",
+          "mode": "crowd",
+          "x": 0.66,
+          "y": 0.81,
+          "scale": 1,
+          "cropBottom": 0.3,
+          "flipX": true,
+          "hitRadius": 0.044,
+          "hintText": "Mira abajo en las mesas largas del banquete sobre la arena."
+        },
+        {
+          "id": "baile-palmeras",
+          "mode": "crowd",
+          "x": 0.82,
+          "y": 0.72,
+          "scale": 0.96,
+          "cropBottom": 0,
+          "flipX": true,
+          "hitRadius": 0.043,
+          "hintText": "Mira a la derecha en la playa donde bailan con música de guitarras."
+        },
+        {
+          "id": "galeon-lejano-der",
+          "mode": "crowd",
+          "x": 0.93,
+          "y": 0.2,
+          "scale": 0.74,
+          "cropBottom": 0.34,
+          "flipX": true,
+          "hitRadius": 0.041,
+          "hintText": "¡Escondite súper secreto! Mira arriba a la derecha en el segundo barco velero."
+        }
+      ],
+      "decoys": [
+        {
+          "id": "cofa-loros",
+          "label": "Mástiles y Loros",
+          "visual": "hotspot",
+          "x": 0.68,
+          "y": 0.22,
+          "hitRadius": 0.06,
+          "message": "¡Tierra a la vista! Los loros saludan desde lo alto de las velas."
+        },
+        {
+          "id": "canoas-remos",
+          "label": "Canoas y Tortugas",
+          "visual": "hotspot",
+          "x": 0.39,
+          "y": 0.77,
+          "hitRadius": 0.065,
+          "message": "¡Las tortugas marinas nadan junto a las canoas del puerto!"
+        },
+        {
+          "id": "castillo-arena",
+          "label": "Castillo de Arena",
+          "visual": "hotspot",
+          "x": 0.56,
+          "y": 0.92,
+          "hitRadius": 0.06,
+          "message": "¡Qué castillo de arena tan grande están haciendo en la playa!"
+        },
+        {
+          "id": "musicos-playa",
+          "label": "Fiesta en la Playa",
+          "visual": "hotspot",
+          "x": 0.88,
+          "y": 0.73,
+          "hitRadius": 0.06,
+          "message": "¡Guitarras, flores y baile alegre bajo las palmeras!"
+        },
+        {
+          "id": "muelle-barcas",
+          "label": "Muelle de Madera",
+          "visual": "hotspot",
+          "x": 0.24,
+          "y": 0.71,
+          "hitRadius": 0.06,
+          "message": "¡Cuántos marineros y princesas llegan en barca al muelle!"
+        },
+        {
+          "id": "frutas-tropicales",
+          "label": "Frutas y Dulces",
+          "visual": "hotspot",
+          "x": 0.19,
+          "y": 0.92,
+          "hitRadius": 0.06,
+          "message": "¡Zumos de piña, cocos fresquitos y pastelitos junto al mar!"
+        }
+      ],
+      "bonusTargets": [
+        {
+          "itemId": "vaiana",
+          "spots": [
+            {
+              "id": "vaiana-canoas-puerto",
+              "mode": "crowd",
+              "x": 0.31,
+              "y": 0.73,
+              "scale": 0.96,
+              "cropBottom": 0.2,
+              "hitRadius": 0.043,
+              "hintText": "Vaiana está en el muelle de madera saludando a las canoas."
+            },
+            {
+              "id": "vaiana-proa-galeon",
+              "mode": "crowd",
+              "x": 0.56,
+              "y": 0.46,
+              "scale": 0.86,
+              "cropBottom": 0.3,
+              "hitRadius": 0.042,
+              "hintText": "Vaiana navega en la cubierta del gran barco central."
+            },
+            {
+              "id": "vaiana-fiesta-arena",
+              "mode": "crowd",
+              "x": 0.76,
+              "y": 0.78,
+              "scale": 0.98,
+              "cropBottom": 0,
+              "hitRadius": 0.043,
+              "hintText": "Vaiana baila sobre la arena cerca de las palmeras."
+            }
+          ]
+        },
+        {
+          "itemId": "pelota-roja",
+          "spots": [
+            {
+              "id": "pelota-castillo-arena",
+              "mode": "crowd",
+              "x": 0.51,
+              "y": 0.9,
+              "scale": 0.98,
+              "hitRadius": 0.042,
+              "hintText": "La pelota roja de playa está abajo junto al castillo de arena."
+            },
+            {
+              "id": "pelota-muelle-izq",
+              "mode": "crowd",
+              "x": 0.18,
+              "y": 0.62,
+              "scale": 0.92,
+              "hitRadius": 0.041,
+              "hintText": "Mira a la izquierda en las escaleras de madera del puerto."
+            },
+            {
+              "id": "pelota-toldos-arriba",
+              "mode": "crowd",
+              "x": 0.48,
+              "y": 0.29,
+              "scale": 0.88,
+              "hitRadius": 0.041,
+              "hintText": "La pelota roja está arriba cerca de los puestos del mercado."
+            }
+          ]
+        },
+        {
+          "itemId": "corona-real",
+          "spots": [
+            {
+              "id": "corona-tesoro-barco",
+              "mode": "crowd",
+              "x": 0.71,
+              "y": 0.51,
+              "scale": 0.9,
+              "hitRadius": 0.041,
+              "hintText": "¡Un tesoro pirata! Mira en la popa del gran galeón."
+            },
+            {
+              "id": "corona-banquete-tropical",
+              "mode": "crowd",
+              "x": 0.25,
+              "y": 0.88,
+              "scale": 0.96,
+              "hitRadius": 0.042,
+              "hintText": "Mira abajo a la izquierda entre las piñas y frutas tropicales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noche-magica",
+      "difficulty": "experto",
+      "baseHeroWidthPct": 2.42,
+      "icon": "🎃",
+      "shortLabel": "Magia",
+      "title": "7. La Noche Mágica del Castillo (Nivel Experto)",
+      "subtitle": "¡Reto final! Entre decenas de brujitas y magos... ¿dónde está Nalúa Brujita?",
+      "bgSrc": "./assets/worlds/mundo-6-magia.jpg",
+      "hero": {
+        "badgeSrc": "./assets/hero/nalua-magia-badge.png",
+        "spriteSrc": "./assets/hero/nalua-magia-sprite.png",
+        "outfitClue": "Reto Experto: Nalúa va vestida de Brujita Mágica con sombrero puntiagudo, vestido morado con cintas amarillas cruzadas y haciendo la V de victoria con las dos manos."
+      },
+      "spots": [
+        {
+          "id": "galeria-banquete-arriba",
+          "mode": "crowd",
+          "x": 0.78,
+          "y": 0.29,
+          "scale": 0.8,
+          "cropBottom": 0.34,
+          "flipX": true,
+          "hitRadius": 0.041,
+          "hintText": "Mira arriba a la derecha en la galería iluminada del banquete."
+        },
+        {
+          "id": "terraza-parasoles-morados",
+          "mode": "crowd",
+          "x": 0.21,
+          "y": 0.45,
+          "scale": 0.88,
+          "cropBottom": 0.3,
+          "flipX": false,
+          "hitRadius": 0.042,
+          "hintText": "Mira a la izquierda en la terraza de sombrillas moradas."
+        },
+        {
+          "id": "tiovivo-escobas",
+          "mode": "crowd",
+          "x": 0.63,
+          "y": 0.62,
+          "scale": 0.94,
+          "cropBottom": 0.2,
+          "flipX": true,
+          "hitRadius": 0.043,
+          "hintText": "Mira justo delante del tiovivo iluminado de calabazas y escobas."
+        },
+        {
+          "id": "fuente-farolillos",
+          "mode": "crowd",
+          "x": 0.35,
+          "y": 0.74,
+          "scale": 0.98,
+          "cropBottom": 0.22,
+          "flipX": false,
+          "hitRadius": 0.043,
+          "hintText": "Mira abajo cerca de la fuente con farolillos flotantes."
+        },
+        {
+          "id": "puente-piedra-arriba",
+          "mode": "crowd",
+          "x": 0.52,
+          "y": 0.23,
+          "scale": 0.74,
+          "cropBottom": 0.38,
+          "flipX": false,
+          "hitRadius": 0.041,
+          "hintText": "¡Qué alto! Mira arriba en el puente cubierto de arcos sobre el río."
+        },
+        {
+          "id": "puestos-tartas-der",
+          "mode": "crowd",
+          "x": 0.89,
+          "y": 0.83,
+          "scale": 1.02,
+          "cropBottom": 0.24,
+          "flipX": true,
+          "hitRadius": 0.044,
+          "hintText": "Mira abajo a la derecha frente a las casetas de rayas moradas y naranjas."
+        },
+        {
+          "id": "escalera-caracol-torre",
+          "mode": "crowd",
+          "x": 0.32,
+          "y": 0.21,
+          "scale": 0.76,
+          "cropBottom": 0.32,
+          "flipX": false,
+          "hitRadius": 0.041,
+          "hintText": "Mira arriba a la izquierda en la escalera exterior de la torre."
+        }
+      ],
+      "decoys": [
+        {
+          "id": "carrusel-calabazas",
+          "label": "Tiovivo de Escobas",
+          "visual": "hotspot",
+          "x": 0.66,
+          "y": 0.52,
+          "hitRadius": 0.065,
+          "message": "¡Un tiovivo mágico con calabazas luminosas y escobas voladoras!"
+        },
+        {
+          "id": "escenario-arpa",
+          "label": "Concierto Mágico",
+          "visual": "hotspot",
+          "x": 0.82,
+          "y": 0.5,
+          "hitRadius": 0.06,
+          "message": "¡El arpa y las flautas suenan bajo las luces doradas!"
+        },
+        {
+          "id": "barca-calabaza",
+          "label": "Barca Calabaza",
+          "visual": "hotspot",
+          "x": 0.52,
+          "y": 0.43,
+          "hitRadius": 0.06,
+          "message": "¡Mira esa barca redonda de calabaza navegando por el canal!"
+        },
+        {
+          "id": "puestos-pociones",
+          "label": "Casetas de Dulces",
+          "visual": "hotspot",
+          "x": 0.13,
+          "y": 0.66,
+          "hitRadius": 0.06,
+          "message": "¡Caramelos brillantes, manzanas dulces y chocolate mágico!"
+        },
+        {
+          "id": "malabaristas-plaza",
+          "label": "Malabares de Luz",
+          "visual": "hotspot",
+          "x": 0.54,
+          "y": 0.64,
+          "hitRadius": 0.06,
+          "message": "¡Chispitas y bolas luminosas volando en mitad de la fiesta!"
+        },
+        {
+          "id": "gatitos-magos",
+          "label": "Aprendices y Gatito",
+          "visual": "hotspot",
+          "x": 0.42,
+          "y": 0.92,
+          "hitRadius": 0.06,
+          "message": "¡Miau! Los pequeños magos hacen estrellitas con sus varitas."
+        }
+      ],
+      "bonusTargets": [
+        {
+          "itemId": "corona-real",
+          "spots": [
+            {
+              "id": "corona-calabazas-plaza",
+              "mode": "crowd",
+              "x": 0.48,
+              "y": 0.71,
+              "scale": 0.96,
+              "hitRadius": 0.042,
+              "hintText": "La corona dorada brilla en el suelo adoquinado del centro."
+            },
+            {
+              "id": "corona-torre-izq",
+              "mode": "crowd",
+              "x": 0.24,
+              "y": 0.26,
+              "scale": 0.84,
+              "hitRadius": 0.041,
+              "hintText": "Mira arriba a la izquierda en los balcones iluminados."
+            },
+            {
+              "id": "corona-concierto-arpa",
+              "mode": "crowd",
+              "x": 0.86,
+              "y": 0.54,
+              "scale": 0.92,
+              "hitRadius": 0.041,
+              "hintText": "La corona está a la derecha junto al escenario de música."
+            }
+          ]
+        },
+        {
+          "itemId": "frozen",
+          "spots": [
+            {
+              "id": "frozen-puente-canal",
+              "mode": "crowd",
+              "x": 0.46,
+              "y": 0.38,
+              "scale": 0.86,
+              "cropBottom": 0.24,
+              "hitRadius": 0.042,
+              "hintText": "Frozen pasea junto al canal mágico cerca de las barcas."
+            },
+            {
+              "id": "frozen-farolillos-izq",
+              "mode": "crowd",
+              "x": 0.26,
+              "y": 0.78,
+              "scale": 0.98,
+              "cropBottom": 0,
+              "hitRadius": 0.043,
+              "hintText": "Frozen brilla abajo a la izquierda cerca de la fuente de farolillos."
+            },
+            {
+              "id": "frozen-galeria-der",
+              "mode": "crowd",
+              "x": 0.71,
+              "y": 0.31,
+              "scale": 0.82,
+              "cropBottom": 0.3,
+              "hitRadius": 0.041,
+              "hintText": "Mira arriba a la derecha en la terraza iluminada del castillo."
+            }
+          ]
+        },
+        {
+          "itemId": "pelota-roja",
+          "spots": [
+            {
+              "id": "pelota-gatitos-abajo",
+              "mode": "crowd",
+              "x": 0.52,
+              "y": 0.89,
+              "scale": 0.98,
+              "hitRadius": 0.042,
+              "hintText": "Los gatitos mágicos juegan abajo con la pelota roja."
+            },
+            {
+              "id": "pelota-casetas-pociones",
+              "mode": "crowd",
+              "x": 0.15,
+              "y": 0.74,
+              "scale": 0.94,
+              "hitRadius": 0.041,
+              "hintText": "Mira abajo a la izquierda frente a las casetas de dulces."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bonusCatalog": {
+    "pelota-roja": {
+      "displayName": "la Pelota Roja",
+      "shortLabel": "Pelota roja",
+      "icon": "🔴",
+      "badgeSrc": "./assets/items/pelota-roja-badge.png",
+      "spriteSrc": "./assets/items/pelota-roja-sprite.png",
+      "widthMultiplier": 0.58,
+      "outfitClue": "Busca una pelota roja brillante con una franja blanca y una estrellita dorada.",
+      "foundMessage": "¡Bien! ¡Encontraste la pelota roja escondida!"
+    },
+    "vaiana": {
+      "displayName": "Vaiana",
+      "shortLabel": "Vaiana",
+      "icon": "🌺",
+      "badgeSrc": "./assets/items/amiga-vaiana-badge.png",
+      "spriteSrc": "./assets/items/amiga-vaiana-sprite.png",
+      "widthMultiplier": 0.98,
+      "outfitClue": "Busca a Vaiana saludando con su flor rosa en el pelo oscuro, traje coral y arena y su collar turquesa del mar.",
+      "foundMessage": "¡Aloha! ¡Encontraste a Vaiana!"
+    },
+    "frozen": {
+      "displayName": "Frozen",
+      "shortLabel": "Frozen",
+      "icon": "❄️",
+      "badgeSrc": "./assets/items/amiga-frozen-badge.png",
+      "spriteSrc": "./assets/items/amiga-frozen-sprite.png",
+      "widthMultiplier": 1.02,
+      "outfitClue": "Busca a Frozen con su melena rubia platino, capa transparente de hielo y cetro de copo de nieve.",
+      "foundMessage": "¡Brillante! ¡Encontraste a Frozen!"
+    },
+    "corona-real": {
+      "displayName": "la Corona Real",
+      "shortLabel": "Corona",
+      "icon": "👑",
+      "badgeSrc": "./assets/items/corona-real-badge.png",
+      "spriteSrc": "./assets/items/corona-real-sprite.png",
+      "widthMultiplier": 0.62,
+      "outfitClue": "Busca una corona dorada perdida con joyas rojas y azules.",
+      "foundMessage": "¡Genial! ¡Recuperaste la Corona Real perdida!"
+    }
+  }
+}

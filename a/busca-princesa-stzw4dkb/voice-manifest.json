@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "generator": "gemini-tts",
+  "model": "gemini-3.8-flash-tts",
+  "clips": {
+    "00xz7197xur": {
+      "file": "assets/voice/narradora-00xz7197xur.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "0d0gvm6xr8g",
+      "text": "¡Busca dónde se ha escondido la Princesa Nalúa en la fiesta!"
+    },
+    "015envqdbdo": {
+      "file": "assets/voice/hada-015envqdbdo.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1uafiirbm0z",
+      "text": "Mira arriba en la terraza de piedra del castillo."
+    },
+    "03juog2afcf": {
+      "file": "assets/voice/hada-03juog2afcf.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1zmjdkodet2",
+      "text": "Mira en el centro del salón entre las parejas que bailan el vals."
+    },
+    "03kp9e6l8iq": {
+      "file": "assets/voice/narradora-03kp9e6l8iq.mp3",
+      "character": "narradora",
+      "emotion": "narracion",
+      "voice": "Sulafat",
+      "rev": "0biye7uteoq",
+      "text": "En el Gran Baile de Palacio, Nalúa tiene su melena castaña suelta, vestido amarillo y azul de estrellitas, tiara con corazón rojo y varita de estrella."
+    },
+    "03tsm7xan2b": {
+      "file": "assets/voice/narradora-03tsm7xan2b.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "1sgkmfuhuqj",
+      "text": "¡Fresas, pasteles y ponche dulce para todos los invitados!"
+    },
+    "08fzs2lwv67": {
+      "file": "assets/voice/narradora-08fzs2lwv67.mp3",
+      "character": "narradora",
+      "emotion": "divertido",
+      "voice": "Sulafat",
+      "rev": "0v2h08t26v0",
+      "text": "¡Cuac, cuac! Los patitos nadan bajo el puente de piedra."
+    },
+    "0absm8pkl43": {
+      "file": "assets/voice/hada-0absm8pkl43.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "085m22c4hfq",
+      "text": "Mira a la derecha junto a la mesa larga de las tartas gigantes."
+    },
+    "0bvv7hpogkv": {
+      "file": "assets/voice/narradora-0bvv7hpogkv.mp3",
+      "character": "narradora",
+      "emotion": "narracion",
+      "voice": "Sulafat",
+      "rev": "052duvl7cpb",
+      "text": "En el Jardín Real, Nalúa lleva su vestido rosa de flores de cerezo, trenzas moradas, tiara dorada y cetro mágico."
+    },
+    "0d18j9zrfxj": {
+      "file": "assets/voice/hada-0d18j9zrfxj.mp3",
+      "character": "hada",
+      "emotion": "divertido",
+      "voice": "Leda",
+      "rev": "1ysijbdzgmv",
+      "text": "¡Cucú, Nalúa! ¡Mira cómo saluda y brilla!"
+    },
+    "0div43z6pde": {
+      "file": "assets/voice/hada-0div43z6pde.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1o19u7ombkk",
+      "text": "Mira abajo a la derecha frente a los puestos de gofres y pastelitos."
+    },
+    "0glmys2e1cq": {
+      "file": "assets/voice/narradora-0glmys2e1cq.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "29l46d90j8h",
+      "text": "¡Qué bonito suenan el arpa dorada y el piano de cola!"
+    },
+    "0gs6idgcfzz": {
+      "file": "assets/voice/narradora-0gs6idgcfzz.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "1xhh29stj75",
+      "text": "¡Cuántas tartas de chocolate y fresa han traído los pasteleros!"
+    },
+    "0hd1780rpzn": {
+      "file": "assets/voice/hada-0hd1780rpzn.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1fkkiwsob83",
+      "text": "Mira abajo a la izquierda entre las mesitas donde toman café y dulces."
+    },
+    "0oiwvo0mkps": {
+      "file": "assets/voice/narradora-0oiwvo0mkps.mp3",
+      "character": "narradora",
+      "emotion": "divertido",
+      "voice": "Sulafat",
+      "rev": "28zm2jcvpvw",
+      "text": "¡Guau, guau! Los perritos reales corren por el césped."
+    },
+    "0wjvi6e6kww": {
+      "file": "assets/voice/hada-0wjvi6e6kww.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1pouzmqbmnh",
+      "text": "Mira a la izquierda entre las mesitas con sombrillas donde toman café."
+    },
+    "0zvyrzzid8u": {
+      "file": "assets/voice/hada-0zvyrzzid8u.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1kl5cj81kt0",
+      "text": "Mira en el puente de piedra del centro sobre el río de los cisnes."
+    },
+    "14wbnwu7vfo": {
+      "file": "assets/voice/hada-14wbnwu7vfo.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "02b2mwljxhm",
+      "text": "Mira en la terraza redonda del castillo donde toman café."
+    },
+    "15rgw1hhlm1": {
+      "file": "assets/voice/narradora-15rgw1hhlm1.mp3",
+      "character": "narradora",
+      "emotion": "narracion",
+      "voice": "Sulafat",
+      "rev": "261hg4bus2r",
+      "text": "Busca a la Princesa Nalúa con su vestido rosa de flores de cerezo, sus trenzas moradas y su cetro brillante."
+    },
+    "16o8j95hu2s": {
+      "file": "assets/voice/narradora-16o8j95hu2s.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "14jgr14buxc",
+      "text": "¡Un, dos, tres! Qué vestidos tan bonitos giran en la pista."
+    },
+    "1apuok6xo2z": {
+      "file": "assets/voice/hada-1apuok6xo2z.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1c0ag4ofytb",
+      "text": "Mira arriba del todo en el mirador de nubes con estrellas."
+    },
+    "1b74308mras": {
+      "file": "assets/voice/hada-1b74308mras.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1w5x3xx4gqh",
+      "text": "Mira arriba a la derecha en la carpa rosa donde bailan sobre las nubes."
+    },
+    "1bly1gzbbks": {
+      "file": "assets/voice/narradora-1bly1gzbbks.mp3",
+      "character": "narradora",
+      "emotion": "divertido",
+      "voice": "Sulafat",
+      "rev": "0ts19zsoips",
+      "text": "¡Miau! Los gatitos juegan con cintas debajo de la mesa de dulces."
+    },
+    "1el748jbkgl": {
+      "file": "assets/voice/narradora-1el748jbkgl.mp3",
+      "character": "narradora",
+      "emotion": "divertido",
+      "voice": "Sulafat",
+      "rev": "0kil7wfkldj",
+      "text": "¡Hopla! Los malabaristas lanzan bolitas de colores al aire."
+    },
+    "1gyd7s8jar1": {
+      "file": "assets/voice/hada-1gyd7s8jar1.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1fkx6tg4zkx",
+      "text": "Mira abajo a la derecha entre los invitados que miran jugar a los perritos."
+    },
+    "1if72wmhbeg": {
+      "file": "assets/voice/narradora-1if72wmhbeg.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "1xitj1sxbv2",
+      "text": "¡Qué rico huele el café recién servido bajo las sombrillas!"
+    },
+    "1m0i4b6tttg": {
+      "file": "assets/voice/narradora-1m0i4b6tttg.mp3",
+      "character": "narradora",
+      "emotion": "curiosidad",
+      "voice": "Sulafat",
+      "rev": "01zhnxe8keq",
+      "text": "¿Dónde está Nalúa con su vestido de estrellas doradas y azules?"
+    },
+    "1m2jowvplu1": {
+      "file": "assets/voice/hada-1m2jowvplu1.mp3",
+      "character": "hada",
+      "emotion": "celebracion",
+      "voice": "Leda",
+      "rev": "1l0jl5twglb",
+      "text": "¡Bravo, Nalúa! ¡Te has encontrado entre todos los invitados!"
+    },
+    "1mmst4ej0ok": {
+      "file": "assets/voice/narradora-1mmst4ej0ok.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "1cs6ll6awu0",
+      "text": "¡Marchando chocolate caliente y café espumoso para el salón!"
+    },
+    "1pilyo8r2bd": {
+      "file": "assets/voice/hada-1pilyo8r2bd.mp3",
+      "character": "hada",
+      "emotion": "alegria",
+      "voice": "Leda",
+      "rev": "0f3lts0o4i6",
+      "text": "¡Mira con atención dentro del círculo mágico de estrellitas!"
+    },
+    "1qg4jf26801": {
+      "file": "assets/voice/hada-1qg4jf26801.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "0y43is5gkrq",
+      "text": "Mira cerca de la orquesta de violines, arpa y piano."
+    },
+    "1t1pywe9xx1": {
+      "file": "assets/voice/narradora-1t1pywe9xx1.mp3",
+      "character": "narradora",
+      "emotion": "narracion",
+      "voice": "Sulafat",
+      "rev": "1h8rcnlfpjf",
+      "text": "En el Festival del Reino, Nalúa lleva su vestido rojo coral de flores, dos trenzas castañas, tiara dorada y cetro brillante."
+    },
+    "1vkwfa631vb": {
+      "file": "assets/voice/hada-1vkwfa631vb.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "2cgajygndmf",
+      "text": "Mira a la derecha donde bailan las parejas alrededor del quiosco de música."
+    },
+    "1x624bztzj5": {
+      "file": "assets/voice/narradora-1x624bztzj5.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "0af0yvrdydk",
+      "text": "¡Mira cómo navegan los barquitos de vela en la fuente!"
+    },
+    "1xp6m8pdsj0": {
+      "file": "assets/voice/narradora-1xp6m8pdsj0.mp3",
+      "character": "narradora",
+      "emotion": "curiosidad",
+      "voice": "Sulafat",
+      "rev": "08xdu2c5xbu",
+      "text": "¿Dónde está Nalúa entre las barcas de cisne, terrazas y puestos de dulces?"
+    },
+    "21od32bx9ke": {
+      "file": "assets/voice/narradora-21od32bx9ke.mp3",
+      "character": "narradora",
+      "emotion": "alegria",
+      "voice": "Sulafat",
+      "rev": "29qskfuhzsf",
+      "text": "¡Violines y música alegre para que bailen los príncipes!"
+    },
+    "24lvvoyzw9l": {
+      "file": "assets/voice/hada-24lvvoyzw9l.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "0215itmhyzf",
+      "text": "Mira en la gran escalera roja de la derecha."
+    },
+    "27bnv7r8tv2": {
+      "file": "assets/voice/hada-27bnv7r8tv2.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "28dpjzfhafk",
+      "text": "Mira arriba a la izquierda asomada en el balcón dorado."
+    },
+    "27hboyvze0w": {
+      "file": "assets/voice/hada-27hboyvze0w.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "1eexiuzdycr",
+      "text": "Mira abajo a la izquierda en las mesitas del té y los pastelitos."
+    },
+    "29duuop77bk": {
+      "file": "assets/voice/hada-29duuop77bk.mp3",
+      "character": "hada",
+      "emotion": "alegria",
+      "voice": "Leda",
+      "rev": "26732ajhrry",
+      "text": "¡Mmm! Mira arriba cerca de la gran mesa llena de tartas de varios pisos."
+    },
+    "2c3cgenjd9l": {
+      "file": "assets/voice/hada-2c3cgenjd9l.mp3",
+      "character": "hada",
+      "emotion": "narracion",
+      "voice": "Leda",
+      "rev": "0vz4lxsutbx",
+      "text": "Mira abajo a la izquierda cerquita del tiovivo de caballitos."
+    },
+    "2dvi925ufrx": {
+      "file": "assets/voice/narradora-2dvi925ufrx.mp3",
+      "character": "narradora",
+      "emotion": "curiosidad",
+      "voice": "Sulafat",
+      "rev": "0ey133r9j92",
+      "text": "¿Dónde está Nalúa Princesa de las Flores entre los cafés y las tartas?"
+    }
+  }
+}

@@ -1,0 +1,595 @@
+:root {
+  --princess-bg: #fff5f9;
+  --princess-surface: #ffffff;
+  --princess-pink: #db2777;
+  --princess-pink-soft: #fce7f3;
+  --princess-gold: #facc15;
+  --princess-border: #f9a8d4;
+}
+
+:root[data-contrast="high"] {
+  --princess-bg: #000000;
+  --princess-surface: #111111;
+  --princess-pink: #facc15;
+  --princess-pink-soft: #222222;
+  --princess-border: #ffffff;
+}
+
+body.profile-kids {
+  background: radial-gradient(circle at top, #fffbeb 0%, var(--princess-bg) 55%, #fce7f3 100%);
+}
+
+:root[data-contrast="high"] body.profile-kids {
+  background: #000000;
+}
+
+.game-shell {
+  max-width: 1340px;
+  margin-inline: auto;
+  padding: 0.5rem 0.7rem 0.9rem;
+  display: grid;
+  gap: 0.48rem;
+}
+
+/* HUD Infantil */
+.hud-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  background: var(--princess-surface);
+  border: 3px solid var(--princess-border);
+  border-radius: 22px;
+  padding: 0.38rem 0.55rem;
+  box-shadow: 0 4px 14px rgba(219, 39, 119, 0.1);
+}
+
+.hero-medal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: var(--touch-kids);
+  padding: 0.28rem 0.8rem 0.28rem 0.32rem;
+  background: var(--princess-pink-soft);
+  border: 3px solid var(--princess-gold);
+  border-radius: 999px;
+  color: var(--text-primary);
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.hero-medal-btn:active {
+  transform: scale(0.96);
+}
+
+.hero-medal-btn img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.hero-medal-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.15;
+}
+
+.hero-medal-kicker {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--princess-pink);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.hero-medal-text strong {
+  font-size: 1rem;
+}
+
+.world-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.world-tab-btn {
+  min-height: var(--touch-kids);
+  min-width: 68px;
+  padding: 0.32rem 0.65rem;
+  border-radius: 18px;
+  border: 3px solid var(--princess-border);
+  background: var(--princess-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  cursor: pointer;
+}
+
+.world-tab-btn--expert {
+  border-color: #eab308;
+  background: #fffbeb;
+}
+
+.world-tab-btn--giant {
+  border-color: #7c3aed;
+  background: linear-gradient(135deg, #fef3c7 0%, #ede9fe 100%);
+}
+
+.expert-star {
+  color: #d97706;
+  font-size: 0.85rem;
+}
+
+.world-tab-btn[aria-current="true"] {
+  background: var(--princess-pink);
+  color: #ffffff;
+  border-color: var(--princess-gold);
+  box-shadow: 0 3px 10px rgba(219, 39, 119, 0.25);
+}
+
+.world-tab-btn[aria-current="true"] .expert-star {
+  color: #fef08a;
+}
+
+:root[data-contrast="high"] .world-tab-btn[aria-current="true"] {
+  color: #000000;
+}
+
+.hud-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.stars-pill {
+  min-height: var(--touch-kids);
+  padding: 0 0.8rem;
+  border-radius: 18px;
+  background: #fef9c3;
+  border: 3px solid #facc15;
+  color: #713f12;
+  font-weight: 800;
+  font-size: 1.12rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.hud-btn {
+  min-height: var(--touch-kids);
+  min-width: var(--touch-kids);
+  padding: 0.4rem 0.75rem;
+  border-radius: 18px;
+  border: 3px solid var(--princess-border);
+  background: var(--princess-surface);
+  color: var(--text-primary);
+  font-size: 1.04rem;
+}
+
+.hud-btn--magic {
+  background: linear-gradient(135deg, #fef08a 0%, #f9a8d4 100%);
+  border-color: #eab308;
+  color: #4a044e;
+}
+
+.hud-btn--pulse {
+  animation: gentlePulse 1.3s ease-in-out infinite;
+}
+
+/* Barra de Misión Multi-Objetivo (Nalúa + Pelota Roja + Vaiana + Frozen...) */
+.quest-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--princess-surface);
+  border: 2.5px solid var(--princess-border);
+  border-radius: 18px;
+  padding: 0.38rem 0.75rem;
+}
+
+.quest-bar__label {
+  font-weight: 800;
+  font-size: 0.98rem;
+  color: var(--princess-pink);
+  margin-right: 0.15rem;
+}
+
+.quest-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.42rem;
+  flex: 1;
+}
+
+.quest-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 56px;
+  padding: 0.25rem 0.75rem 0.25rem 0.3rem;
+  border-radius: 999px;
+  border: 3px solid var(--princess-border);
+  background: #fffafc;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.quest-chip:active {
+  transform: scale(0.96);
+}
+
+.quest-chip.is-focused {
+  border-color: #eab308;
+  background: #fef9c3;
+  box-shadow: 0 2px 8px rgba(234, 179, 8, 0.32);
+}
+
+.quest-chip.is-found {
+  border-color: #16a34a;
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.quest-chip img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #ffffff;
+  border: 2px solid rgba(219, 39, 119, 0.25);
+  flex-shrink: 0;
+}
+
+.quest-chip__status {
+  font-size: 1.05rem;
+}
+
+.quest-next-btn {
+  min-height: 54px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.96rem;
+  border-radius: 999px;
+}
+
+.story-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--princess-surface);
+  border: 2px solid var(--princess-border);
+  border-radius: 16px;
+  padding: 0.45rem 0.9rem;
+}
+
+.story-banner p {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 700;
+}
+
+.placeholder-pill {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #f59e0b;
+}
+
+/* Escenario panorámico / Mapa Gigante con lupa hasta 4x y arrastre suave */
+.stage-wrapper {
+  position: relative;
+  border-radius: 22px;
+  border: 4px solid var(--princess-gold);
+  background: #fdf2f8;
+  box-shadow: 0 10px 26px rgba(131, 24, 67, 0.16);
+  overflow: hidden;
+}
+
+.stage-viewport {
+  width: 100%;
+  max-height: 78dvh;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.stage-viewport.is-zoomed {
+  cursor: grab;
+}
+
+.stage-viewport.is-dragging {
+  cursor: grabbing;
+}
+
+.stage-canvas {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: crosshair;
+  transition: width 0.2s ease;
+}
+
+.world-bg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.stage-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Personajes y objetos integrados a la escala real de la multitud */
+.hiding-group {
+  position: absolute;
+  width: 3.2%;
+  transform: translate(-50%, -55%);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.hero-crowd-sprite {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 2px 2px rgba(55, 30, 20, 0.28));
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+}
+
+.hero-crowd-sprite.is-flipped {
+  transform: scaleX(-1);
+}
+
+.hero-crowd-sprite.is-waving {
+  animation: heroWallyWave 0.95s ease-in-out infinite;
+  filter: drop-shadow(0 0 9px rgba(250, 204, 21, 0.98));
+}
+
+.hero-crowd-sprite.is-found {
+  clip-path: none !important;
+  z-index: 14;
+  transform: translateY(-10%) scale(1.45) !important;
+  filter: drop-shadow(0 0 10px #22c55e) drop-shadow(0 5px 10px rgba(0, 0, 0, 0.3));
+}
+
+.found-pin {
+  position: absolute;
+  top: -12px;
+  right: -10px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  z-index: 18;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.foreground-prop {
+  position: absolute;
+  left: 50%;
+  bottom: -6%;
+  width: 115%;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+.foreground-prop svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Hotspots interactivos */
+.decoy-marker {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.decoy-marker--hotspot {
+  width: 9%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.decoy-marker--sprite {
+  width: 6.5%;
+}
+
+.decoy-marker--sprite svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.decoy-marker.is-bouncing {
+  animation: decoyPop 0.65s ease;
+}
+
+.decoy-marker--hotspot.is-bouncing {
+  background: radial-gradient(circle, rgba(254, 240, 138, 0.78) 0%, rgba(244, 114, 182, 0) 72%);
+  box-shadow: 0 0 18px rgba(250, 204, 21, 0.75);
+}
+
+/* Pistas mágicas */
+.hint-halo {
+  position: absolute;
+  width: 28%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 5px dashed #facc15;
+  background: radial-gradient(circle, rgba(254, 249, 195, 0.34) 0%, rgba(244, 114, 182, 0.1) 65%, transparent 78%);
+  box-shadow: 0 0 24px rgba(250, 204, 21, 0.85);
+  animation: haloSpinPulse 2.1s ease-in-out infinite;
+  z-index: 8;
+}
+
+.hint-halo--expert {
+  width: 32%;
+}
+
+.hint-halo--giant {
+  width: 22%;
+}
+
+.hint-halo--tight {
+  width: 10%;
+  border-style: solid;
+}
+
+.tap-ripple {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 3px solid #fef08a;
+  background: rgba(255, 255, 255, 0.42);
+  animation: rippleOut 0.5s ease-out forwards;
+}
+
+/* Modales */
+.celebration-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(80, 7, 36, 0.56);
+  backdrop-filter: blur(3px);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  z-index: 30;
+}
+
+.celebration-overlay[hidden] {
+  display: none;
+}
+
+.celebration-card {
+  width: min(100%, 460px);
+  background: var(--princess-surface);
+  border: 5px solid var(--princess-gold);
+  border-radius: 28px;
+  padding: 1.3rem;
+  text-align: center;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
+  animation: cardPopIn 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.wanted-full-sprite {
+  height: 175px;
+  width: auto;
+  margin: 0.35rem auto 0.65rem;
+  display: block;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.18));
+}
+
+.celebration-stars {
+  font-size: 2.1rem;
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+
+.celebration-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin-bottom: 0.35rem;
+}
+
+.celebration-card h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.65rem;
+  color: var(--princess-pink);
+}
+
+.celebration-card p {
+  margin: 0 0 1rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+.celebration-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.celebration-btn {
+  min-height: 70px;
+  flex: 1 1 170px;
+  font-size: 1.12rem;
+}
+
+.parent-footer {
+  margin-top: 0.2rem;
+}
+
+.parent-a11y-details summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  padding: 0.3rem 0;
+}
+
+@keyframes gentlePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+
+@keyframes heroWallyWave {
+  0%, 100% { transform: rotate(-6deg) scale(1.12); }
+  50% { transform: rotate(6deg) scale(1.24); }
+}
+
+@keyframes decoyPop {
+  0% { transform: translate(-50%, -50%) scale(1); }
+  45% { transform: translate(-50%, -50%) scale(1.25); }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+@keyframes haloSpinPulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(0.96); opacity: 0.86; }
+  50% { transform: translate(-50%, -50%) scale(1.05); opacity: 1; }
+}
+
+@keyframes rippleOut {
+  0% { transform: translate(-50%, -50%) scale(0.35); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1.65); opacity: 0; }
+}
+
+@keyframes cardPopIn {
+  from { transform: scale(0.84); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

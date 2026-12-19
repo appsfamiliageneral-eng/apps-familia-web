@@ -1,0 +1,19 @@
+{
+  "name": "Busca a la Princesa Nalúa",
+  "short_name": "Nalúa",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff5f9",
+  "theme_color": "#db2777",
+  "icons": [
+    {
+      "src": "./assets/hero/nalua-jardin-badge.png",
+      "sizes": "240x240",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

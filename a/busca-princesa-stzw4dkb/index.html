@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#db2777">
+  <title>Busca a la Princesa Nalúa</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="../../packages/ui-kit/tokens.css">
+  <link rel="stylesheet" href="../../packages/ui-kit/base.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="profile-kids">
+  <div class="game-shell">
+    <header class="hud-bar" aria-label="Panel del juego">
+      <button type="button" id="hero-target-btn" class="hero-medal-btn" aria-label="Ver de cerca a quién buscamos">
+        <img id="hero-badge-img" src="./assets/hero/nalua-jardin-badge.png" alt="Retrato de búsqueda" width="60" height="60">
+        <span class="hero-medal-text">
+          <span class="hero-medal-kicker">¡Ver de cerca!</span>
+          <strong id="app-title">Princesa Nalúa</strong>
+        </span>
+      </button>
+
+      <nav id="world-tabs" class="world-tabs" aria-label="Elegir mundo de princesas"></nav>
+
+      <div class="hud-actions">
+        <div id="stars-counter" class="stars-pill" aria-label="Estrellas conseguidas">⭐ 0</div>
+        <button type="button" id="hint-btn" class="btn hud-btn hud-btn--magic" aria-label="Pedir pista mágica">
+          <span aria-hidden="true">🪄</span>
+          <span>Pista</span>
+        </button>
+        <button type="button" id="zoom-btn" class="btn hud-btn" aria-pressed="false" aria-label="Cambiar lupa">
+          <span aria-hidden="true">🔍</span>
+          <span id="zoom-label">1x</span>
+        </button>
+        <button type="button" id="sound-btn" class="btn hud-btn" aria-pressed="false" aria-label="Activar o silenciar sonido">
+          <span id="sound-icon" aria-hidden="true">🔊</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Barra visual de Misión: Nalúa + objetos y amigas adicionales a encontrar -->
+    <section class="quest-bar" id="quest-bar" aria-label="Objetos y personajes por encontrar">
+      <span class="quest-bar__label">🔎 Busca:</span>
+      <div id="quest-items" class="quest-items"></div>
+      <button type="button" id="quick-next-btn" class="btn btn-primary quest-next-btn" hidden>
+        ➡️ Siguiente fiesta
+      </button>
+    </section>
+
+    <div class="story-banner">
+      <p id="story-message" aria-live="polite">¡Busca a la Princesa Nalúa y a sus amigos escondidos en la fiesta!</p>
+      <span id="placeholder-pill" class="placeholder-pill" hidden>Modo Gigante</span>
+    </div>
+
+    <main class="stage-wrapper" id="stage-wrapper">
+      <div class="stage-viewport" id="stage-viewport">
+        <div class="stage-canvas" id="stage-canvas" role="application" aria-label="Lámina llena de personajes para buscar a la Princesa Nalúa y objetos mágicos">
+          <img id="world-bg" class="world-bg" src="./assets/worlds/mundo-1-jardin.jpg" alt="Fiesta en el mundo de princesas" draggable="false">
+          <div id="decoys-layer" class="stage-layer"></div>
+          <div id="hiding-layer" class="stage-layer"></div>
+          <div id="effects-layer" class="stage-layer stage-layer--pointer-none"></div>
+        </div>
+      </div>
+
+      <section id="wanted-modal" class="celebration-overlay" hidden aria-live="polite">
+        <div class="celebration-card wanted-card">
+          <h2 id="wanted-modal-title">¡Así es lo que buscamos!</h2>
+          <img id="wanted-full-sprite" class="wanted-full-sprite" src="./assets/hero/nalua-jardin-sprite.png" alt="Figura completa a buscar">
+          <p id="wanted-clue-text">Busca a la Princesa Nalúa en medio de la fiesta.</p>
+          <button type="button" id="close-wanted-btn" class="btn btn-primary celebration-btn">
+            🔎 ¡Vamos a buscar!
+          </button>
+        </div>
+      </section>
+
+      <section id="celebration-modal" class="celebration-overlay" hidden aria-live="assertive">
+        <div class="celebration-card">
+          <div class="celebration-stars" aria-hidden="true">🌟👑🌟</div>
+          <img id="celebration-avatar" class="celebration-avatar" src="./assets/hero/nalua-jardin-badge.png" alt="">
+          <h2 id="celebration-title">¡Lo encontraste todo!</h2>
+          <p id="celebration-text">¡Bravo, Nalúa!</p>
+          <div class="celebration-actions">
+            <button type="button" id="replay-world-btn" class="btn btn-ghost celebration-btn">
+              🔄 Nuevos escondites
+            </button>
+            <button type="button" id="next-world-btn" class="btn btn-primary celebration-btn">
+              ➡️ Siguiente fiesta
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="parent-footer">
+      <details class="parent-a11y-details">
+        <summary>Opciones visuales para adultos</summary>
+        <div id="a11y-controls"></div>
+      </details>
+    </footer>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
